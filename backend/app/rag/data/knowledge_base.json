@@ -1,0 +1,58 @@
+[
+  {
+    "id": "policy-inspection-fee",
+    "category": "policy",
+    "title": "Standard Inspection & Visit Charge",
+    "keywords": ["inspection", "visit charge", "visiting", "fee", "checkup", "service charge"],
+    "content": "Standard technician inspection charge is INR 249, which is adjusted into the final repair bill if the customer proceeds with repair."
+  },
+  {
+    "id": "policy-reschedule",
+    "category": "policy",
+    "title": "Rescheduling & Time Slots",
+    "keywords": ["reschedule", "slot", "timing", "morning", "afternoon", "evening", "not home"],
+    "content": "Available service windows are 09:00-12:00 (Morning), 12:00-15:00 (Afternoon), and 15:00-18:00 (Evening). Customers who will not be home are rescheduled to a confirmed window."
+  },
+  {
+    "id": "policy-warranty",
+    "category": "policy",
+    "title": "Repair Warranty Policy",
+    "keywords": ["warranty", "guarantee", "spare parts"],
+    "content": "Shramii provides a 30-day service warranty on labor and manufacturer-backed warranty on replaced genuine spare parts."
+  },
+  {
+    "id": "price-ac-gas",
+    "category": "pricing",
+    "title": "Split / Window AC Gas Refill",
+    "keywords": ["ac", "gas", "refill", "cooling", "split ac", "window ac"],
+    "content": "Split or Window AC complete gas refill (R32/R410A) costs INR 2,400 including pressure leak check."
+  },
+  {
+    "id": "price-ac-service",
+    "category": "pricing",
+    "title": "AC Jet Pump Cleaning Service",
+    "keywords": ["ac", "service", "cleaning", "jet", "wash"],
+    "content": "AC foam-jet servicing costs INR 599 for Split AC and INR 499 for Window AC."
+  },
+  {
+    "id": "price-ro-filter",
+    "category": "pricing",
+    "title": "RO Water Purifier Filter Kit",
+    "keywords": ["ro", "purifier", "filter", "membrane", "tds", "water"],
+    "content": "Standard RO sediment + carbon filter replacement costs INR 1,150; RO membrane replacement costs INR 1,850."
+  },
+  {
+    "id": "price-washer-drain",
+    "category": "pricing",
+    "title": "Washing Machine Drain Pump",
+    "keywords": ["washing machine", "washer", "drain", "pump", "spin"],
+    "content": "Washing machine drain pump cleaning is INR 450; drain pump motor replacement costs INR 1,350."
+  },
+  {
+    "id": "price-microwave-magnetron",
+    "category": "pricing",
+    "title": "Microwave Heating / Magnetron",
+    "keywords": ["microwave", "heating", "magnetron", "fuse"],
+    "content": "Microwave high-voltage fuse replacement costs INR 550; standard magnetron replacement costs INR 1,950."
+  }
+]
