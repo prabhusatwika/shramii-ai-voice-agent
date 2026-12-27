@@ -198,7 +198,7 @@ npm run build
 
 ## 12. Demo Video & LangSmith Traces
 
-- **Demo Video (Google Drive):** `<ADD_GOOGLE_DRIVE_DEMO_VIDEO_LINK_HERE>`
+- **Demo Video (Google Drive):** https://drive.google.com/file/d/1pjYHFui4xqh-EypeQHNlbF9Hd1ocf6GA/view?usp=sharing
 - **LangSmith Traces:** See [docs/langsmith-traces.md](docs/langsmith-traces.md) for verified successful, urgent-escalation, and failed trace IDs and URLs in project `shramii-voice-ai-agent`.
 - **Architecture & Test Docs:** [docs/architecture.md](docs/architecture.md), [docs/integration-design.md](docs/integration-design.md), [docs/test-results.md](docs/test-results.md).
 
